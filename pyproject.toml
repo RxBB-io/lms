@@ -14,7 +14,7 @@ dependencies = [
     "beautifulsoup4~=4.12.2",
     "lxml~=5.0.0",
     "cairocffi~=1.6.1",
-    "razorpay~=1.4.1",
+    "razorpay~=2.0.1",
     "fuzzywuzzy~=0.18.0",
 ]
 
